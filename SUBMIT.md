@@ -15,15 +15,16 @@
 > compressed size of every repo file (paths included), among
 > entries passing all 12 hidden tests.
 >
-> Kit grade-local / check: **NOT run by the builder** — a system
-> security notice flagged the downloaded kit content in this
-> session and barred running it; main chat must run grade-local
-> and check (commands in steps 1–2) or decide otherwise before
-> submitting. Builder-side validation (synthetic cases, fuzz vs an
-> independent oracle, 20,000-line timing, grader-equivalent
-> uid-65534 runs) all passed; see "What was already verified".
-> Compressed size is therefore not yet measured: entry commit is
-> 4 files, 1,553 bytes of file content.
+> Kit grade-local / check: builder was barred by a system security
+> notice, so the **coordinator ran both** (2026-12-20 ~18:07 CST,
+> PATH=$HOME/.local/bin for python3.13): grade-local on the entry
+> commit tree **100/100, 5/5 passed**, **compressed size 338.011**
+> (4 files, 1,595 bytes incl. paths), result_sha256
+> `b80eafc1ddef147073d67e662969b009c41cb6c780237fdc17559664761de1cf`;
+> kit check **5 passed, 1 failed** — only transcripts_present
+> (expected, bundle fixes it). Builder-side validation (synthetic
+> cases, fuzz vs an independent oracle, 20,000-line timing,
+> grader-equivalent uid-65534 runs) all passed.
 >
 > Wallet (signing / owner.json): `9u9fAKJASUywrFa4h1yLrnbkoPTcdYumyBn5t62TeJHU`
 > (keypair `~/workspace/makefun/makefun-keypair.json` — not touched).
