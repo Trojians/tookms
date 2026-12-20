@@ -1,0 +1,1 @@
+import os,re;os.umask(18);e=os.getenv;i=e('MAKEFUN_INPUT_DIR','/input');f=os.listdir(i)[0];print(sum(map(int,re.findall('took=(\\d+)ms',open(i+'/'+f).read()))),file=open(e('MAKEFUN_OUTPUT_DIR','/output')+'/'+f[:-2]+'out','w'))
